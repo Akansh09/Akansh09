@@ -101,35 +101,13 @@ Stability work for platforms serving 10,000+ concurrent enterprise sessions — 
 | Weekly coordination overhead | **↓ 15 hrs** | QA productivity tooling (CRED) |
 
 ---
-
-## 📁 Repositories
-
-### 🤖 GenAI & Agentic QA
-
-| Repo | Description |
-|---|---|
-| [`agentic-qa-workflow`](https://github.com/Akansh09/agentic-qa-workflow) | Autonomous pipeline: PRD reader → PR analyzer → test case generator → reviewer → push to Test Manager |
-| [`llm-test-framework`](https://github.com/Akansh09/llm-test-framework) | Python framework for validating LLM responses: accuracy scoring, RAG precision, hallucination detection |
-| [`genai-testing-cookbook`](https://github.com/Akansh09/genai-testing-cookbook) | Practical patterns for testing prompt pipelines, contextual memory, and AI system edge cases |
-
-### 🔧 Automation Frameworks
-
-| Repo | Description |
-|---|---|
-| [`api-automation-framework`](https://github.com/Akansh09/api-automation-framework) | Java + Rest Assured + TestNG — modular, CI-ready, parallel execution |
-| [`playwright-bdd-starter`](https://github.com/Akansh09/playwright-bdd-starter) | TypeScript + Playwright + Cucumber BDD boilerplate with GitHub Actions |
-| [`visualtesting`](https://github.com/Akansh09/visualtesting) | Visual regression testing setup |
-| [`sonar-analysis`](https://github.com/Akansh09/sonar-analysis) | SonarQube integration with GitHub Actions CI |
-
----
-
 ## 🏢 Career Timeline
 
 ```
 2024 – now  │ Lead SDET · TestMU AI (fmr. LambdaTest)
             │   GenAI validation, Agentic QA, LLM quality engineering
             │
-2023 – 2024 │ SDET · CRED
+2023 – 2024 │ SDET (L4) · CRED
             │   Fintech quality engineering, payment systems, API automation
             │
 2021 – 2023 │ SDET II · Innovaccer
@@ -144,19 +122,6 @@ Stability work for platforms serving 10,000+ concurrent enterprise sessions — 
 2018 – 2020 │ Testing Engineer · InfoEdge
             │   Property platform, performance testing (JMeter), React migration
 ```
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-![Akansh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akansh09&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akansh09&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff)
-
-</div>
-
 ---
 
 <div align="center">
